@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STODICOS — Building the Future of Connected Experiences</title>
+  <meta name="google-site-verification" content="CBpSaVE9SbNLPHf39UjBOsyqSGyqMTw95RY6VNABMSk" />
+  <meta name="description"
+    content="STODICOS is a global technology company creating the next generation of smart wearables, immersive VR/XR, and connected experiences. Explore Vision, Nexus, and our app ecosystem.">
+  <meta name="keywords"
+    content="STODICOS, smart glasses, VR headset, immersive technology, AR glasses, connected experiences">
+  <meta name="author" content="STODICOS">
+  <meta property="og:title" content="STODICOS — Building the Future of Connected Experiences">
+  <meta property="og:description"
+    content="Explore the next generation of smart wearables, immersive VR, and connected experiences from STODICOS.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-bg.png">
+  <meta property="og:url" content="https://stodicos.com/">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar navbar--transparent" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="logo" id="nav-logo">
+          <img src="assets/logo.png" alt="STODICOS" class="logo-icon-img">
+          <img src="assets/wordmark_light.png" alt="STODICOS" class="logo-wordmark logo-wordmark--light">
+          <img src="assets/wordmark_dark.png" alt="STODICOS" class="logo-wordmark logo-wordmark--dark">
+        </a>
+        <ul class="nav-links">
+          <li><a href="store.html" class="nav-link" id="nav-vision">Vision</a></li>
+          <li><a href="store.html#nexus" class="nav-link" id="nav-nexus">Nexus</a></li>
+          <li><a href="store.html#apps" class="nav-link" id="nav-apps">Apps &amp; Services</a></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <div class="nav-right-links">
+          <a href="about.html" class="nav-link" id="nav-explore">Explore STODICOS</a>
+          <a href="support.html" class="nav-link" id="nav-support">Support</a>
+        </div>
+        <div class="nav-icons">
+          <button class="nav-icon" id="nav-search" aria-label="Search">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+            </svg>
+          </button>
+          <button class="nav-icon" id="nav-globe" aria-label="Region">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+            </svg>
+          </button>
+          <button class="nav-icon nav-icon-wrap" id="nav-cart" aria-label="Cart">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.01 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+            </svg>
+            <span class="nav-cart-badge" data-cart-count hidden>0</span>
+          </button>
+          <button class="nav-icon" id="nav-account" aria-label="Account">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+            </svg>
+          </button>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="store.html">Vision</a>
+    <a href="store.html#nexus">Nexus</a>
+    <a href="store.html#apps">Apps &amp; Services</a>
+    <a href="about.html">Explore STODICOS</a>
+    <a href="support.html">Support</a>
+    <a href="#region" id="mobile-nav-globe">Region</a>
+    <a href="#account" id="mobile-nav-account">Account</a>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-overlay-inner">
+      <button class="search-close" id="search-close" aria-label="Close search">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+        </svg>
+      </button>
+      <div class="search-content">
+        <h2 class="search-heading">What are you looking for?</h2>
+        <div class="search-input-wrap">
+          <svg class="search-input-icon" viewBox="0 0 24 24">
+            <path
+              d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+          </svg>
+          <input type="text" class="search-input" id="search-input" placeholder="Search products, articles..."
+            autocomplete="off">
+        </div>
+        <div class="search-results" id="search-results"></div>
+        <div class="search-quick-links">
+          <span class="search-quick-label">Popular:</span>
+          <a href="store.html" class="search-quick-link">Vision Pro</a>
+          <a href="store.html" class="search-quick-link">Vision Lite</a>
+          <a href="store.html#nexus" class="search-quick-link">Nexus</a>
+          <a href="about.html" class="search-quick-link">About Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Sidebar -->
+  <div class="sidebar-overlay" id="cart-overlay"></div>
+  <aside class="sidebar-panel" id="cart-panel">
+    <div class="sidebar-header">
+      <h3 class="sidebar-title">Your Cart</h3>
+      <button class="sidebar-close" id="cart-close" aria-label="Close cart">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+        </svg>
+      </button>
+    </div>
+    <div class="sidebar-body">
+      <div class="sidebar-empty">
+        <svg viewBox="0 0 24 24" class="sidebar-empty-icon">
+          <path
+            d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.01 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+        </svg>
+        <p>Your cart is empty</p>
+        <a href="store.html" class="btn btn-primary">Shop Now</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Account Sidebar -->
+  <div class="sidebar-overlay" id="account-overlay"></div>
+  <aside class="sidebar-panel" id="account-panel">
+    <div class="sidebar-header">
+      <h3 class="sidebar-title">Account</h3>
+      <button class="sidebar-close" id="account-close" aria-label="Close account">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+        </svg>
+      </button>
+    </div>
+    <div class="sidebar-body">
+      <div class="sidebar-empty">
+        <svg viewBox="0 0 24 24" class="sidebar-empty-icon">
+          <path
+            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+        </svg>
+        <p>Sign in to access your account</p>
+        <button class="btn btn-primary" id="btn-signin">Sign In</button>
+        <p class="sidebar-sub-text">New to STODICOS? <a href="javascript:void(0)" data-create-account>Create account</a>
+        </p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <video id="hero-bg-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-bg.png">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+        <!-- Fallback image if video can't play -->
+        <img src="assets/hero-bg.png" alt="STODICOS Vision smart glasses" id="hero-bg-img">
+      </video>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>✦</span> STODICOS Vision
+      </div>
+      <h1 class="hero-title">Building the Future of Connected Experiences</h1>
+      <p class="hero-subtitle">Discover the world's most advanced smart wearables — now with AI integration, immersive
+        displays, and seamless connectivity.</p>
+      <div class="hero-ctas">
+        <a href="#explore" class="btn btn-primary" id="hero-cta-shop">Explore Products</a>
+        <a href="#about" class="btn btn-secondary" id="hero-cta-learn">Learn More</a>
+      </div>
+    </div>
+    <!-- Sound Toggle Button -->
+    <button class="hero-sound-toggle" id="hero-sound-toggle" aria-label="Toggle sound">
+      <svg class="sound-icon sound-off" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.796 8.796 0 0021 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 003.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z" />
+      </svg>
+      <svg class="sound-icon sound-on" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+        <path
+          d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
+      </svg>
+    </button>
+  </section>
+
+  <!-- ============================================================
+       EXPLORE STORE
+       ============================================================ -->
+  <section class="explore-store" id="explore">
+    <div class="container">
+      <h2 class="section-title reveal">Explore the STODICOS Store</h2>
+      <div class="category-grid">
+        <a href="store.html" class="category-card reveal reveal-delay-1" id="category-vision">
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" />
+            </svg>
+          </div>
+          <span class="category-name">STODICOS Vision</span>
+        </a>
+        <a href="store.html#nexus" class="category-card reveal reveal-delay-2" id="category-nexus">
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8l5-9v4h3l-5 9z" />
+            </svg>
+          </div>
+          <span class="category-name">STODICOS Nexus</span>
+        </a>
+        <a href="store.html#apps" class="category-card reveal reveal-delay-3" id="category-apps">
+          <div class="category-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M17 1H7c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm-5 20c-.83 0-1.5-.67-1.5-1.5S11.17 18 12 18s1.5.67 1.5 1.5S12.83 21 12 21zm5-4H7V4h10v13z" />
+            </svg>
+          </div>
+          <span class="category-name">Apps &amp; Services</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRODUCT SHOWCASE (Dual Cards)
+       ============================================================ -->
+  <section class="product-showcase" id="products">
+    <div class="container">
+      <div class="product-grid">
+        <!-- Vision Pro Card -->
+        <div class="product-card reveal" id="product-vision-pro">
+          <img src="assets/product-vision-pro.png" alt="STODICOS Vision Pro smart AR glasses" class="product-card-img"
+            loading="lazy">
+          <div class="product-card-content">
+            <span class="product-card-label">STODICOS Vision</span>
+            <h3 class="product-card-title">Vision Pro</h3>
+            <p class="product-card-desc">Premium AI-powered smart glasses with integrated display and all-day comfort.
+            </p>
+            <div class="product-card-ctas">
+              <a href="store.html#vision" class="btn btn-primary" id="btn-vision-pro-shop">Shop</a>
+              <a href="store.html#vision" class="btn btn-secondary" id="btn-vision-pro-learn">Learn more</a>
+            </div>
+          </div>
+        </div>
+        <!-- Vision Lite Card -->
+        <div class="product-card reveal reveal-delay-2" id="product-vision-lite">
+          <img src="assets/product-vision-lite.png" alt="STODICOS Vision Lite lifestyle smart glasses"
+            class="product-card-img" loading="lazy">
+          <div class="product-card-content">
+            <span class="product-card-label">STODICOS Vision</span>
+            <h3 class="product-card-title">Vision Lite</h3>
+            <p class="product-card-desc">Lightweight everyday smart glasses — style meets intelligence.</p>
+            <div class="product-card-ctas">
+              <a href="store.html#vision" class="btn btn-primary" id="btn-vision-lite-shop">Shop</a>
+              <a href="store.html#vision" class="btn btn-secondary" id="btn-vision-lite-learn">Learn more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SMART DISPLAY SECTION
+       ============================================================ -->
+  <section class="smart-display" id="display">
+    <div class="container">
+      <div class="smart-display-card reveal">
+        <div class="smart-display-content">
+          <span class="smart-display-badge">Coming Soon</span>
+          <h2 class="smart-display-title">STODICOS Vision Display</h2>
+          <p class="smart-display-desc">The world's first smart glasses with a private in-lens display. See
+            notifications, navigate, and access AI — all without looking at your phone.</p>
+          <a href="javascript:void(0)" class="btn btn-dark" id="btn-display-notify" data-notify="Vision Display">Get
+            Notified</a>
+        </div>
+        <div class="smart-display-image">
+          <img src="assets/smart-display.png" alt="STODICOS Vision Display with in-lens holographic screen"
+            loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       IMMERSIVE EXPERIENCE (VR Section)
+       ============================================================ -->
+  <section class="immersive" id="immersive">
+    <div class="container">
+      <div class="immersive-bg">
+        <img src="assets/vr-experience.png" alt="Person wearing STODICOS Nexus VR headset in virtual landscape"
+          loading="lazy">
+        <div class="immersive-overlay"></div>
+      </div>
+      <div class="immersive-content reveal">
+        <p class="immersive-label">STODICOS Nexus</p>
+        <h2 class="immersive-title">Redefining Reality</h2>
+        <p class="immersive-desc">Step into worlds beyond imagination. The STODICOS Nexus delivers breathtaking VR with
+          4K passthrough and 100+ immersive experiences.</p>
+        <div class="immersive-ctas">
+          <a href="store.html#nexus" class="btn btn-primary" id="btn-nexus-shop">Shop Nexus</a>
+          <a href="store.html#apps" class="btn btn-secondary" id="btn-nexus-apps">Browse experiences</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHY STODICOS
+       ============================================================ -->
+  <section class="why-section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">Why shop at STODICOS</h2>
+      <div class="why-grid">
+        <div class="why-card reveal reveal-delay-1" id="why-shipping">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" />
+            </svg>
+          </div>
+          <h3 class="why-title">Free Worldwide Shipping</h3>
+          <p class="why-desc">Complimentary express delivery on all orders. No minimum purchase required.</p>
+        </div>
+        <div class="why-card reveal reveal-delay-2" id="why-returns">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 16.03 20 14.08 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v4l5-5-5-5v4z" />
+            </svg>
+          </div>
+          <h3 class="why-title">30-Day Easy Returns</h3>
+          <p class="why-desc">Not satisfied? Return any product within 30 days for a full refund, no questions asked.
+          </p>
+        </div>
+        <div class="why-card reveal reveal-delay-3" id="why-authentic">
+          <div class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" />
+            </svg>
+          </div>
+          <h3 class="why-title">100% Authentic Products</h3>
+          <p class="why-desc">Every product is designed, manufactured, and shipped directly by STODICOS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LATEST FROM STODICOS (Blog)
+       ============================================================ -->
+  <section class="blog-section" id="blog">
+    <div class="container">
+      <h2 class="section-title reveal">Latest from STODICOS</h2>
+      <div class="blog-grid">
+        <a href="blog.html" class="blog-card-link reveal" id="blog-post-1">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="assets/blog-1.png" alt="STODICOS CEO presenting Vision Pro at keynote event"
+                class="blog-card-img" loading="lazy">
+            </div>
+            <div class="blog-card-content">
+              <h3 class="blog-card-title">The future is wearable: STODICOS unveils next-generation Vision Pro at annual
+                keynote</h3>
+            </div>
+          </article>
+        </a>
+        <a href="blog.html" class="blog-card-link reveal reveal-delay-2" id="blog-post-2">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="assets/blog-2.png" alt="Person enjoying VR experience with STODICOS Nexus at home"
+                class="blog-card-img" loading="lazy">
+            </div>
+            <div class="blog-card-content">
+              <h3 class="blog-card-title">How STODICOS Nexus is transforming the way we work, play, and connect from
+                home</h3>
+            </div>
+          </article>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEWSLETTER
+       ============================================================ -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <form class="newsletter-inner reveal" id="newsletter-form">
+        <div class="newsletter-title">Get news and updates<br>from STODICOS</div>
+        <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Email" required
+          aria-label="Email address">
+        <button type="submit" class="newsletter-btn" id="newsletter-submit">Sign up</button>
+        <p class="newsletter-terms">
+          By signing up, you agree to receive updates and marketing messages from STODICOS about our products and
+          services.
+          You may unsubscribe at any time. Your subscription is subject to our <a href="support.html#terms">Terms</a>
+          and <a href="support.html#privacy">Privacy Policy</a>.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="assets/logo.png" alt="STODICOS" class="logo-icon-img">
+            <img src="assets/wordmark_dark.png" alt="STODICOS" class="logo-wordmark">
+          </div>
+          <div class="footer-socials">
+            <a href="support.html#contact" class="footer-social-icon" id="social-facebook" aria-label="Facebook">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/stodicos/" target="_blank" rel="noopener" class="footer-social-icon"
+              id="social-instagram" aria-label="Instagram">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2m-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5M12 7a5 5 0 110 10 5 5 0 010-10m0 2a3 3 0 100 6 3 3 0 000-6z" />
+              </svg>
+            </a>
+            <a href="support.html#contact" class="footer-social-icon" id="social-x" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@STODICOS" target="_blank" rel="noopener" class="footer-social-icon"
+              id="social-youtube" aria-label="YouTube">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Store Column -->
+        <div class="footer-column" id="footer-store">
+          <h4>STODICOS Store</h4>
+          <ul>
+            <li><a href="store.html#vision">Vision Pro</a></li>
+            <li><a href="store.html#vision">Vision Lite</a></li>
+            <li><a href="store.html#vision">Vision Display</a></li>
+            <li><a href="store.html#vision">Compare Glasses</a></li>
+            <li><a href="store.html#nexus">STODICOS Nexus</a></li>
+            <li><a href="store.html#nexus">Nexus Accessories</a></li>
+            <li><a href="store.html#apps">Apps &amp; Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+
+        <!-- Community Column -->
+        <div class="footer-column" id="footer-community">
+          <h4>Community</h4>
+          <ul>
+            <li><a href="about.html">Creators</a></li>
+            <li><a href="about.html">Developers</a></li>
+            <li><a href="about.html">Businesses</a></li>
+            <li><a href="about.html">Non-profits</a></li>
+            <li><a href="about.html">Download SDKs</a></li>
+            <li><a href="about.html">Partner Programme</a></li>
+          </ul>
+          <h4 style="margin-top: 1.5rem;">Our Actions</h4>
+          <ul>
+            <li><a href="support.html#privacy">Data &amp; Privacy</a></li>
+            <li><a href="about.html">Responsible Business</a></li>
+            <li><a href="support.html#accessibility">Accessibility</a></li>
+          </ul>
+        </div>
+
+        <!-- About Us Column -->
+        <div class="footer-column" id="footer-about">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html">About STODICOS</a></li>
+            <li><a href="about.html#leadership">Company Info</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="about.html">Media Gallery</a></li>
+            <li><a href="about.html">Brand Resources</a></li>
+            <li><a href="about.html">For Investors</a></li>
+            <li><a href="blog.html">Newsroom</a></li>
+          </ul>
+        </div>
+
+        <!-- Policies Column -->
+        <div class="footer-column" id="footer-policies">
+          <h4>Support &amp; Legal</h4>
+          <ul>
+            <li><a href="support.html">Help Centre</a></li>
+            <li><a href="support.html#orders">Order Status</a></li>
+            <li><a href="support.html#returns">Returns</a></li>
+            <li><a href="support.html#contact">Find a Shop</a></li>
+            <li><a href="support.html#terms">Legal</a></li>
+            <li><a href="support.html#terms">Terms of Sale</a></li>
+          </ul>
+          <h4 style="margin-top: 1.5rem;">Policies</h4>
+          <ul>
+            <li><a href="support.html#terms">Community Standards</a></li>
+            <li><a href="support.html#privacy">Privacy Policy</a></li>
+            <li><a href="support.html#terms">Terms</a></li>
+            <li><a href="support.html#cookies">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 STODICOS. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="support.html#privacy">Privacy</a>
+          <a href="support.html#terms">Terms</a>
+          <a href="support.html#cookies">Cookies</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
