@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer — STODICOS</title>
+  <meta name="description" content="Meet the developer behind STODICOS.">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body>
+  <nav class="navbar navbar--solid" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="logo" aria-label="STODICOS home">
+          <img src="assets/logo.png" alt="STODICOS" class="logo-icon-img">
+          <img src="assets/wordmark_light.png" alt="STODICOS" class="logo-wordmark logo-wordmark--light">
+          <img src="assets/wordmark_dark.png" alt="STODICOS" class="logo-wordmark logo-wordmark--dark">
+        </a>
+        <ul class="nav-links">
+          <li><a href="store.html" class="nav-link">Vision</a></li>
+          <li><a href="store.html#nexus" class="nav-link">Nexus</a></li>
+          <li><a href="store.html#apps" class="nav-link">Apps &amp; Services</a></li>
+        </ul>
+      </div>
+      <div class="nav-right">
+        <div class="nav-right-links">
+          <a href="about.html" class="nav-link">Explore STODICOS</a>
+          <a href="support.html" class="nav-link">Support</a>
+        </div>
+        <div class="nav-icons">
+          <button class="nav-icon" id="nav-search" aria-label="Search"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></button>
+          <button class="nav-icon nav-icon-wrap" id="nav-cart" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.01 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2z"/></svg><span class="nav-cart-badge" data-cart-count hidden>0</span></button>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="store.html">Vision</a><a href="store.html#nexus">Nexus</a><a href="store.html#apps">Apps &amp; Services</a>
+    <a href="about.html">Explore STODICOS</a><a href="support.html">Support</a><a href="developer.html">About Developer</a>
+    <a href="#region" id="mobile-nav-globe">Region</a><a href="#cart" id="mobile-nav-cart">Cart</a>
+  </div>
+
+  <div class="search-overlay" id="search-overlay"><div class="search-overlay-inner"><button class="search-close" id="search-close" aria-label="Close search"><svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button><div class="search-content"><h2 class="search-heading">What are you looking for?</h2><div class="search-input-wrap"><input type="text" class="search-input" id="search-input" placeholder="Search products, articles..." autocomplete="off"></div><div class="search-results" id="search-results"></div></div></div></div>
+  <div class="sidebar-overlay" id="cart-overlay"></div><aside class="sidebar-panel" id="cart-panel"><div class="sidebar-header"><h3 class="sidebar-title">Your Cart</h3><button class="sidebar-close" id="cart-close" aria-label="Close cart">×</button></div><div class="sidebar-body"></div></aside>
+
+  <main>
+    <section class="developer-hero">
+      <div class="developer-orb developer-orb--one"></div><div class="developer-orb developer-orb--two"></div>
+      <div class="container developer-hero-inner">
+        <img class="developer-avatar" src="assets/aniket-akal.jpg" alt="Aniket Akal, Founder and CEO of STODICOS">
+        <span class="developer-eyebrow">The person behind the product</span>
+        <h1>About the<br><span>Developer.</span></h1>
+        <p class="developer-intro">Founder and CEO of STODICOS, and an AI developer building useful, sharp, future-ready digital experiences.</p>
+        <div class="developer-actions"><a class="btn btn-primary" href="#developer-story">My Story</a><a class="btn btn-outline developer-outline" href="https://www.instagram.com/mr_aniket_akal/" target="_blank" rel="noopener">Instagram</a></div>
+      </div>
+    </section>
+
+    <section class="page-section" id="developer-story"><div class="container developer-grid reveal"><div><span class="developer-section-label">INTRODUCTION</span><h2 class="section-title developer-title">Hello, I’m <span>Aniket Akal</span>.</h2></div><div class="developer-copy"><p>I’m the founder and CEO of STODICOS and an AI developer. I enjoy combining artificial intelligence, software development, and modern IT ideas to create experiences that feel useful, sharp, and future-ready.</p><p>Through STODICOS, I’m focused on building technology that is thoughtful, practical, and ready for what comes next.</p></div></div></section>
+
+    <section class="page-section page-section--alt"><div class="container"><span class="developer-section-label">WHAT I DO</span><h2 class="section-title developer-title">Building for what’s next.</h2><div class="developer-focus-grid"><article class="developer-focus-card reveal"><span>01</span><h3>Product Vision</h3><p>Set the direction for useful, human-centered technology.</p></article><article class="developer-focus-card reveal reveal-delay-1"><span>02</span><h3>Design &amp; Experience</h3><p>Create clear, immersive experiences people enjoy using.</p></article><article class="developer-focus-card reveal reveal-delay-2"><span>03</span><h3>Technology</h3><p>Build practical systems that turn ideas into real products.</p></article></div></div></section>
+
+    <section class="developer-quote"><div class="container reveal"><span class="developer-quote-mark">“</span><blockquote>Technology is at its best when it makes the future feel more human.</blockquote><p>— Aniket Akal</p></div></section>
+
+    <section class="page-cta"><div class="container reveal"><h2 class="page-cta-title">Let’s build something meaningful.</h2><p class="page-cta-desc">Follow my work and ideas on Instagram.</p><div class="page-cta-buttons"><a href="https://www.instagram.com/mr_aniket_akal/" target="_blank" rel="noopener" class="btn btn-primary">@mr_aniket_akal</a></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-top"><div class="footer-brand"><a href="index.html" class="footer-logo"><img src="assets/logo.png" alt="STODICOS" class="logo-icon-img"><img src="assets/wordmark_dark.png" alt="STODICOS" class="logo-wordmark"></a></div><div class="footer-column"><h4>STODICOS</h4><ul><li><a href="store.html">Store</a></li><li><a href="about.html">About Us</a></li></ul></div><div class="footer-column"><h4>Company</h4><ul><li><a href="developer.html">About Developer</a></li><li><a href="careers.html">Careers</a></li><li><a href="blog.html">Newsroom</a></li></ul></div><div class="footer-column"><h4>Support</h4><ul><li><a href="support.html">Help Center</a></li><li><a href="support.html#contact">Contact</a></li></ul></div></div><div class="footer-bottom"><span>© 2026 STODICOS. All rights reserved.</span></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
