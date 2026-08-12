@@ -490,9 +490,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // === Mobile Nav - Extra Items (Region & Account) ===
+  // === Mobile Nav - Extra Items (Region, Cart & Account) ===
   const mobileAccountBtn = document.getElementById('mobile-nav-account');
   const mobileRegionBtn = document.getElementById('mobile-nav-globe');
+  const mobileCartBtn = document.getElementById('mobile-nav-cart');
 
   if (mobileAccountBtn) {
     mobileAccountBtn.addEventListener('click', (e) => {
@@ -507,6 +508,14 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       setMobileMenu(false);
       showToast('Region: India (INR). More regions coming soon.');
+    });
+  }
+
+  if (mobileCartBtn) {
+    mobileCartBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      setMobileMenu(false);
+      openCart();
     });
   }
 
