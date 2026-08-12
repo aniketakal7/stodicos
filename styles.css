@@ -1590,6 +1590,36 @@ input {
     margin-right: auto;
   }
 
+  /* Keep the complete hero message and its stacked actions inside the
+     viewport on phones. The desktop spacing is intentionally more generous. */
+  .hero {
+    height: 100svh;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 0 var(--space-md);
+  }
+
+  .hero-badge {
+    margin-bottom: var(--space-md);
+  }
+
+  .hero-title {
+    margin-bottom: var(--space-sm);
+    letter-spacing: -0.8px;
+  }
+
+  .hero-subtitle {
+    line-height: 1.45;
+    margin-bottom: var(--space-lg);
+  }
+
+  /* The mute button competes with the second full-width CTA on small screens. */
+  .hero-sound-toggle {
+    display: none;
+  }
+
   .btn {
     width: 100%;
   }
@@ -1625,6 +1655,18 @@ input {
 
   .product-card-content {
     padding: var(--space-lg);
+  }
+
+  .hero-content {
+    padding: 0 var(--space-sm);
+  }
+
+  .hero-badge {
+    margin-bottom: var(--space-sm);
+  }
+
+  .hero-subtitle {
+    margin-bottom: var(--space-md);
   }
 }
 
